@@ -1,0 +1,54 @@
+<Window
+xmlns="https://github.com/avaloniaui"
+xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+x:Class="PP1b2.Views.UserFormWindow"
+Width="370" Height="450"
+Title="Учетные записи">
+
+    <StackPanel Margin="20" Spacing="10">
+
+        <TextBlock Text="Режим"/>
+        <ComboBox ItemsSource="{Binding Modes}"
+                  SelectedItem="{Binding SelectedMode}"
+                  Width="330"/>
+
+        <TextBlock Text="ФИО сотрудника"/>
+       <ComboBox ItemsSource="{Binding Employees}"
+                  SelectedItem="{Binding SelectedEmployee}"
+                  Width="330">
+    <ComboBox.ItemTemplate>
+        <DataTemplate>
+            <TextBlock Text="{Binding FullName}"/>
+        </DataTemplate>
+    </ComboBox.ItemTemplate>
+</ComboBox>
+
+
+        <TextBlock Text="Логин"/>
+        <TextBox Text="{Binding Login}" MaxLength="50"/>
+
+        <TextBlock Text="Пароль"/>
+        <TextBox Text="{Binding Password}" MaxLength="50"/>
+
+        <TextBlock Text="Роль"/>
+        <ComboBox ItemsSource="{Binding Roles}"
+                  SelectedItem="{Binding Role}"/>
+
+        <DockPanel Margin="0 20 0 0">
+
+    <!-- Кнопка Отмена -->
+    <Button Content="Отмена"
+            Command="{Binding CancelCommand}"
+            DockPanel.Dock="Right"
+            Margin="10 0 0 0"/>
+
+    <!-- Кнопка Сохранить / Удалить -->
+    <Button Content="{Binding ActionButtonText}"
+            Command="{Binding ActionCommand}"
+            DockPanel.Dock="Left"
+            Margin="0 0 10 0"/>
+</DockPanel>
+
+
+    </StackPanel>
+</Window>

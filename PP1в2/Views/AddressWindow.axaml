@@ -1,0 +1,51 @@
+<Window
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    x:Class="PP1b2.Views.AddressWindow"
+    Width="600" Height="400"
+    Title="Адреса">
+
+    <DockPanel Margin="10">
+
+        <!-- Кнопки сверху -->
+        <Grid DockPanel.Dock="Top"
+              ColumnDefinitions="*, *, *"
+              Margin="0 0 0 10">
+
+            <Button Content="Добавить"
+        Command="{Binding AddCommand}"
+        IsEnabled="{Binding CanAdd}"
+        Grid.Column="0"
+        HorizontalAlignment="Left"/>
+
+<Button Content="Изменить"
+        Command="{Binding EditCommand}"
+        IsEnabled="{Binding CanEdit}"
+        Grid.Column="1"
+        HorizontalAlignment="Center"/>
+
+<Button Content="Удалить"
+        Command="{Binding DeleteCommand}"
+        IsEnabled="{Binding CanDelete}"
+        Grid.Column="2"
+        HorizontalAlignment="Right"/>
+
+        </Grid>
+
+        <!-- Таблица -->
+        <ScrollViewer>
+        <DataGrid ItemsSource="{Binding Addresses}"
+                  SelectedItem="{Binding SelectedAddress}"
+                  IsReadOnly="True"
+                  AutoGenerateColumns="False">
+
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding AddressId}" Width="50"/>
+                <DataGridTextColumn Header="Адрес" Binding="{Binding FullAddress}" Width="*"/>
+            </DataGrid.Columns>
+
+        </DataGrid>
+            </ScrollViewer>
+
+    </DockPanel>
+</Window>

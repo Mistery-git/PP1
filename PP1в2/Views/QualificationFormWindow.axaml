@@ -1,0 +1,34 @@
+<Window
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    x:Class="PP1b2.QualificationFormWindow"
+    Width="400" Height="300"
+    Title="Квалификация">
+
+    <StackPanel Margin="20" Spacing="10">
+
+        <TextBlock Text="Название"/>
+        <TextBox Text="{Binding QualificationName}" MaxLength="50"/>
+
+        <TextBlock Text="Дата последней"/>
+        <DatePicker SelectedDate="{Binding LastQualifDate}"/>
+
+        <TextBlock Text="Дата следующей"/>
+        <DatePicker SelectedDate="{Binding NextQualifDate}"/>
+
+        <DockPanel Margin="0 20 0 0">
+
+    <Button Content="Отмена"
+            Command="{Binding CancelCommand}"
+            DockPanel.Dock="Right"
+            Margin="10 0 0 0"/>
+
+    <Button Content="Сохранить"
+            Command="{Binding SaveCommand}"
+            DockPanel.Dock="Left"
+            Margin="0 0 10 0"/>
+
+</DockPanel>
+
+    </StackPanel>
+</Window>

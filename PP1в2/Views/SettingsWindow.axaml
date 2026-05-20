@@ -1,0 +1,18 @@
+<Window
+xmlns="https://github.com/avaloniaui"
+xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+x:Class="PP1b2.Views.SettingsWindow"
+Width="200" Height="250"
+Title="Справочники">
+
+    <StackPanel Margin="20" Spacing="10">
+
+        <Button Content="Отделы" Command="{Binding OpenDepartmentsCommand}"/>
+        <Button Content="Образование" Command="{Binding OpenEducationCommand}"/>
+        <Button Content="Квалификация" Command="{Binding OpenQualificationCommand}"/>
+        <Button Content="Адреса" Command="{Binding OpenAddressCommand}"/>
+        <Button Content="Кабинеты" Command="{Binding OpenCabinetCommand}"/>
+        
+
+    </StackPanel>
+</Window>

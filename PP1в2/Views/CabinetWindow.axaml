@@ -1,0 +1,56 @@
+<Window
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    x:Class="PP1b2.Views.CabinetWindow"
+    Width="700" Height="450"
+    Title="Кабинеты">
+
+    <DockPanel Margin="10">
+
+        <!-- Блок кнопок закреплён сверху -->
+        <Grid DockPanel.Dock="Top"
+              ColumnDefinitions="*, *, *"
+              Margin="0 0 0 10">
+
+            <!-- Левая кнопка -->
+            <Button Content="Добавить"
+                    Command="{Binding AddCommand}"
+                    IsEnabled="{Binding CanAdd}"
+                    Grid.Column="0"
+                    HorizontalAlignment="Left"/>
+
+            <!-- Центральная кнопка -->
+            <Button Content="Изменить"
+                    Command="{Binding EditCommand}"
+                    IsEnabled="{Binding CanEdit}"
+                    Grid.Column="1"
+                    HorizontalAlignment="Center"/>
+
+            <!-- Правая кнопка -->
+            <Button Content="Удалить"
+                    Command="{Binding DeleteCommand}"
+                    IsEnabled="{Binding CanDelete}"
+                    Grid.Column="2"
+                    HorizontalAlignment="Right"/>
+
+        </Grid>
+
+        <!-- Таблица занимает всё оставшееся пространство -->
+        <ScrollViewer>
+        <DataGrid ItemsSource="{Binding Cabinets}"
+                  SelectedItem="{Binding SelectedCabinet}"
+                  IsReadOnly="True"
+                  AutoGenerateColumns="False">
+
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding CabinetId}" Width="50"/>
+                <DataGridTextColumn Header="Адрес" Binding="{Binding Address.FullAddress}" Width="2*"/>
+                <DataGridTextColumn Header="Номер" Binding="{Binding CabinetNumber}" Width="100"/>
+                <DataGridTextColumn Header="Название" Binding="{Binding CabinetName}" Width="*"/>
+            </DataGrid.Columns>
+
+        </DataGrid>
+            </ScrollViewer>
+
+    </DockPanel>
+</Window>

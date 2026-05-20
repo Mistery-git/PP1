@@ -1,0 +1,37 @@
+<Window
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:conv="using:PP1b2.Converters"
+    x:Class="PP1b2.Views.LoginWindow"
+    Width="400" Height="270"
+    Title="Вход">
+
+    <StackPanel Margin="20" Spacing="10">
+
+        <TextBlock Text="Логин"/>
+        <TextBox Text="{Binding Login}"/>
+
+        <TextBlock Text="Пароль"/>
+
+        <!-- Скрытый пароль -->
+        <TextBox Text="{Binding Password, Mode=TwoWay}"
+                 PasswordChar="*"
+                 IsVisible="{Binding ShowPassword, Converter={StaticResource InverseBoolConverter}}"/>
+
+        <!-- Открытый пароль -->
+        <TextBox Text="{Binding Password, Mode=TwoWay}"
+                 IsVisible="{Binding ShowPassword}"/>
+
+        <CheckBox Content="Показать пароль"
+                  IsChecked="{Binding ShowPassword}"/>
+
+        <Button Content="Войти"
+                Width="120"
+                HorizontalAlignment="Center"
+                Command="{Binding LoginCommand}"/>
+
+        <TextBlock Text="{Binding ErrorMessage}"
+                   Foreground="Red"/>
+
+    </StackPanel>
+</Window>

@@ -1,0 +1,30 @@
+<Window
+xmlns="https://github.com/avaloniaui"
+xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+x:Class="PP1b2.Views.AccessFormWindow"
+Width="400" Height="300"
+Title="Допуски">
+
+    <StackPanel Margin="20" Spacing="10">
+
+        <TextBlock Text="ФИО сотрудника"/>
+        <ComboBox ItemsSource="{Binding Employees}"
+                  SelectedItem="{Binding SelectedEmployee}"
+                  Width="360">
+    <ComboBox.ItemTemplate>
+        <DataTemplate>
+            <TextBlock Text="{Binding FullName}"/>
+        </DataTemplate>
+    </ComboBox.ItemTemplate>
+</ComboBox>
+
+
+        <CheckBox Content="ЭЦП" IsChecked="{Binding AccessEcp}"/>
+        <CheckBox Content="СКЗИ" IsChecked="{Binding AccessSkzi}"/>
+        <CheckBox Content="ПДн" IsChecked="{Binding AccessPdn}"/>
+
+        <Button Content="Сохранить"
+                Command="{Binding SaveCommand}"/>
+
+    </StackPanel>
+</Window>

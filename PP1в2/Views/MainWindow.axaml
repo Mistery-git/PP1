@@ -1,0 +1,294 @@
+<Window
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    x:Class="PP1b2.Views.MainWindow"
+    WindowState="Maximized"
+    Title="Главное меню">
+
+    <DockPanel>
+
+        <!-- ВЕРХНЯЯ ПАНЕЛЬ -->
+<Grid DockPanel.Dock="Top" Margin="10">
+    <Grid.ColumnDefinitions>
+        <ColumnDefinition Width="Auto"/>   <!-- Левая группа -->
+        <ColumnDefinition Width="*"/>      <!-- Пустое пространство -->
+        <ColumnDefinition Width="Auto"/>   <!-- Правая группа -->
+    </Grid.ColumnDefinitions>
+
+    <!-- ЛЕВАЯ ГРУППА -->
+    <StackPanel Grid.Column="0"
+                Orientation="Horizontal"
+                Spacing="10">
+
+        <!-- Информация о пользователе -->
+        <TextBlock Text="{Binding CurrentUserInfo}"
+                   FontWeight="Bold"
+                   VerticalAlignment="Center"
+                   Margin="0 0 15 0"/>
+
+        <!-- Кнопки сотрудников -->
+        <Button Content="Обновить"
+        Command="{Binding RefreshCommand}"
+        
+        IsEnabled="{Binding CanEdit}"/>
+
+        <Button Content="Добавить"
+        Command="{Binding AddEmployeeCommand}"
+        IsEnabled="{Binding CanEdit}"/>
+
+        <Button Content="Изменить"
+        Command="{Binding EditEmployeeCommand}"
+        IsEnabled="{Binding CanEdit}"/>
+
+        <Button Content="Удалить"
+        Command="{Binding DeleteEmployeeCommand}"
+        IsEnabled="{Binding CanDelete}"/>
+
+
+    </StackPanel>
+
+    <!-- ПРАВАЯ ГРУППА -->
+    <StackPanel Grid.Column="2"
+                Orientation="Horizontal"
+                Spacing="10">
+
+        <Button Content="Допуски"
+        Command="{Binding OpenAccessFormCommand}"
+        IsEnabled="{Binding CanManageAccess}"/>
+
+        <Button Content="Управление пользователями"
+        Command="{Binding OpenUserFormCommand}"
+        IsEnabled="{Binding CanManageUsers}"/>
+
+        <Button Content="Справочники"
+        Command="{Binding OpenSettingsCommand}"
+        IsEnabled="{Binding CanManageSettings}"/>
+
+        <Button Content="Экспорт"
+        Command="{Binding PrintListCommand}"/>
+
+
+        <Button Content="Выход"
+        Command="{Binding LogoutCommand}"/>
+
+
+    </StackPanel>
+</Grid>
+
+
+
+
+        <!-- ПАНЕЛЬ ПОИСКА / ФИЛЬТРОВ / СОРТИРОВКИ -->
+<TabControl DockPanel.Dock="Top"
+            Margin="10"
+            HorizontalAlignment="Stretch">
+    <TabControl.Styles>
+        <Style Selector="TabItem">
+            <Setter Property="FontSize" Value="14"/>
+        </Style>
+    </TabControl.Styles>
+    <!-- Вкладка ПОИСК -->
+    <TabItem Header="Поиск">
+        <StackPanel Orientation="Horizontal"
+                    HorizontalAlignment="Left"
+                    Spacing="20"
+                    Margin="10">
+
+            <StackPanel Orientation="Horizontal" Spacing="8">
+                
+                <TextBox Text="{Binding SearchText}" Width="200"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Spacing="8">
+                <TextBlock Text="По" VerticalAlignment="Center"/>
+                <ComboBox ItemsSource="{Binding SearchFields}"
+                          SelectedItem="{Binding SelectedSearchField}"
+                          Width="200"/>
+            </StackPanel>
+
+        </StackPanel>
+    </TabItem>
+
+
+    <!-- Вкладка ФИЛЬТРАЦИЯ -->
+    <TabItem Header="Фильтрация">
+        <StackPanel Orientation="Horizontal"
+                    HorizontalAlignment="Left"
+                    Spacing="20"
+                    Margin="10">
+
+            <StackPanel Orientation="Horizontal" Spacing="8">
+                <TextBlock Text="Отдел:" VerticalAlignment="Center"/>
+                <ComboBox ItemsSource="{Binding Departments}"
+                          SelectedItem="{Binding SelectedDepartment}"
+                          Width="200"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Spacing="8">
+                <TextBlock Text="Пол:" VerticalAlignment="Center"/>
+                <ComboBox ItemsSource="{Binding Genders}"
+                          SelectedItem="{Binding SelectedGender}"
+                          Width="200"/>
+            </StackPanel>
+
+            <StackPanel Orientation="Horizontal" Spacing="8">
+    <TextBlock Text="Квалификация:" VerticalAlignment="Center"/>
+    <ComboBox ItemsSource="{Binding Qualifications}"
+              SelectedItem="{Binding SelectedQualification}"
+              Width="200"/>
+</StackPanel>
+
+        </StackPanel>
+    </TabItem>
+
+
+    <!-- Вкладка СОРТИРОВКА -->
+    <TabItem Header="Сортировка">
+        <StackPanel Orientation="Horizontal"
+                    HorizontalAlignment="Left"
+                    Spacing="20"
+                    Margin="10">
+
+            <StackPanel Orientation="Horizontal" Spacing="8">
+                <TextBlock Text="Поле:" VerticalAlignment="Center"/>
+                <ComboBox ItemsSource="{Binding SortOptions}"
+                          SelectedItem="{Binding SelectedSortOption}"
+                          Width="200"/>
+            </StackPanel>
+
+            <CheckBox Content="Обратный порядок"
+                      IsChecked="{Binding SortDescending}"
+                      VerticalAlignment="Center"/>
+
+        </StackPanel>
+    </TabItem>
+
+</TabControl>
+
+
+
+
+
+        <!-- ОСНОВНАЯ ОБЛАСТЬ -->
+        <Grid ColumnDefinitions="2*, 1*">
+
+            <!-- ТАБЛИЦА -->
+            <ScrollViewer Grid.Column="0" Margin="10">
+                <DataGrid ItemsSource="{Binding Employees}"
+                          SelectedItem="{Binding SelectedEmployee}"
+                          IsReadOnly="True"
+                          AutoGenerateColumns="False"
+                          HorizontalAlignment="Stretch"
+                          VerticalAlignment="Stretch">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="ФИО" Binding="{Binding FullName}" Width="*"/>
+                        <DataGridTextColumn Header="Отдел" Binding="{Binding DepartmentName}" Width="*"/>
+                        <DataGridTextColumn Header="Кабинет" Binding="{Binding CabinetName}" Width="*"/>
+                        <DataGridTextColumn Header="Должность" Binding="{Binding Position}" Width="*"/>
+                        <DataGridTextColumn Header="Пол" Binding="{Binding Gender}" Width="*"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </ScrollViewer>
+
+
+           <!-- ПРАВАЯ ПАНЕЛЬ -->
+<ScrollViewer Grid.Column="1"
+              Margin="10"
+              MaxWidth="480"
+              HorizontalAlignment="Stretch"
+              VerticalAlignment="Stretch">
+
+    <Grid RowDefinitions="Auto, *">
+
+        <!-- ЗАГОЛОВОК -->
+        <TextBlock Grid.Row="0"
+                   Text="Информация о сотруднике"
+                   FontSize="20"
+                   FontWeight="Bold"
+                   HorizontalAlignment="Center"
+                   Margin="0 0 0 25"/>
+
+        <!-- ДВЕ КОЛОНКИ -->
+        <Grid Grid.Row="1"
+              ColumnDefinitions="1.2*, 0.8*"
+              ColumnSpacing="40">
+
+            <Grid Grid.Column="0">
+    <StackPanel Spacing="8">
+
+        <TextBlock Text="{Binding SelectedEmployee.FullName}"
+                   FontSize="16"
+                   FontWeight="Bold"
+                   TextWrapping="NoWrap"
+                   Margin="0 0 0 20"/>
+
+        <TextBlock Text="Дата рождения:" FontWeight="Bold"/>
+        <TextBlock Text="{Binding SelectedEmployee.BirthDate, StringFormat='{}{0:dd.MM.yyyy}'}"/>
+
+        <TextBlock Text="Дата приема:" FontWeight="Bold"/>
+        <TextBlock Text="{Binding SelectedEmployee.HireDate, StringFormat='{}{0:dd.MM.yyyy}'}"/>
+
+        <TextBlock Text="Пол:" FontWeight="Bold"/>
+        <TextBlock Text="{Binding SelectedEmployee.Gender}"/>
+
+        <TextBlock Text="Отдел:" FontWeight="Bold"/>
+        <TextBlock Text="{Binding SelectedEmployee.DepartmentName}"/>
+
+        <TextBlock Text="Должность:" FontWeight="Bold"/>
+        <TextBlock Text="{Binding SelectedEmployee.Position}"/>
+
+        <TextBlock Text="Адрес:" FontWeight="Bold"/>
+        <TextBlock Text="{Binding SelectedEmployee.AddressName}"/>
+
+        <TextBlock Text="Кабинет:" FontWeight="Bold"/>
+        <TextBlock Text="{Binding SelectedEmployee.CabinetName}"/>
+
+        <TextBlock Text="График работы:" FontWeight="Bold"/>
+        <TextBlock Text="{Binding SelectedEmployee.WorkSchedule}"/>
+
+        <TextBlock Text="Начальный стаж:" FontWeight="Bold"/>
+        <TextBlock Text="{Binding SelectedEmployee.InitialExperience}"/>
+
+        <TextBlock Text="Рассчитанный стаж:" FontWeight="Bold"/>
+        <TextBlock Text="{Binding SelectedEmployee.CalculatedExperience}"/>
+
+    </StackPanel>
+</Grid>
+
+
+            <!-- ЛЕВАЯ КОЛОНКА (второстепенная) -->
+            <Grid Grid.Column="1" Margin="0 40 0 0">
+    <StackPanel Spacing="8">
+
+        <TextBlock Text="Образование:" FontWeight="Bold"/>
+        <TextBlock Text="{Binding SelectedEmployee.EducationName}" TextWrapping="Wrap"/>
+
+        <TextBlock Text="Квалификация:" FontWeight="Bold"/>
+        <TextBlock Text="{Binding SelectedEmployee.QualificationName}" TextWrapping="Wrap"/>
+
+        <TextBlock Text="Руководитель:" FontWeight="Bold"/>
+        <TextBlock Text="{Binding SelectedEmployee.SupervisorName}" TextWrapping="Wrap"/>
+
+        <TextBlock Text="Допуски:" FontSize="16" FontWeight="Bold" Margin="0 10 0 0"/>
+
+        <TextBlock Text="ЭЦП:" FontWeight="Bold"/>
+        <TextBlock Text="{Binding SelectedEmployee.EcpAccess}" TextWrapping="Wrap"/>
+
+        <TextBlock Text="ПДн:" FontWeight="Bold"/>
+        <TextBlock Text="{Binding SelectedEmployee.PdnAccess}" TextWrapping="Wrap"/>
+
+        <TextBlock Text="СКЗИ:" FontWeight="Bold"/>
+        <TextBlock Text="{Binding SelectedEmployee.SkziAccess}" TextWrapping="Wrap"/>
+
+    </StackPanel>
+</Grid>
+</Grid>
+
+    </Grid>
+
+</ScrollViewer>
+
+        </Grid>
+
+    </DockPanel>
+</Window>

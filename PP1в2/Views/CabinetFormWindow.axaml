@@ -1,0 +1,43 @@
+<Window
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    x:Class="PP1b2.CabinetFormWindow"
+    Width="400" Height="300"
+    Title="Кабинет">
+
+    <StackPanel Margin="20" Spacing="10">
+
+        <TextBlock Text="Адрес"/>
+        <ComboBox ItemsSource="{Binding Addresses}"
+                  SelectedItem="{Binding SelectedAddress}"
+                  Width="360">
+            <ComboBox.ItemTemplate>
+                <DataTemplate>
+                    <TextBlock Text="{Binding FullAddress}"/>
+                </DataTemplate>
+            </ComboBox.ItemTemplate>
+        </ComboBox>
+
+        <TextBlock Text="Номер кабинета"/>
+        <TextBox Text="{Binding CabinetNumber}" MaxLength="5"/>
+
+        <TextBlock Text="Название кабинета"/>
+        <TextBox Text="{Binding CabinetName}" MaxLength="50"/>
+
+        <DockPanel Margin="0 20 0 0">
+
+    <Button Content="Отмена"
+            Command="{Binding CancelCommand}"
+            DockPanel.Dock="Right"
+            Margin="10 0 0 0"/>
+
+    <Button Content="Сохранить"
+            Command="{Binding SaveCommand}"
+            DockPanel.Dock="Left"
+            Margin="0 0 10 0"/>
+
+</DockPanel>
+
+
+    </StackPanel>
+</Window>

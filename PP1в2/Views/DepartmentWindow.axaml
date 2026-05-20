@@ -1,0 +1,50 @@
+<Window
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    x:Class="PP1b2.Views.DepartmentWindow"
+    Width="500" Height="400"
+    Title="Отделы">
+
+    <DockPanel Margin="10">
+
+        <!-- Кнопки сверху -->
+        <Grid DockPanel.Dock="Top"
+              ColumnDefinitions="*, *, *"
+              Margin="0 0 0 10">
+
+            <Button Content="Добавить"
+                    Command="{Binding AddCommand}"
+                    IsEnabled="{Binding CanAdd}"
+                    Grid.Column="0"
+                    HorizontalAlignment="Left"/>
+
+            <Button Content="Изменить"
+                    Command="{Binding EditCommand}"
+                    IsEnabled="{Binding CanEdit}"
+                    Grid.Column="1"
+                    HorizontalAlignment="Center"/>
+
+            <Button Content="Удалить"
+                    Command="{Binding DeleteCommand}"
+                    IsEnabled="{Binding CanDelete}"
+                    Grid.Column="2"
+                    HorizontalAlignment="Right"/>
+        </Grid>
+
+        <!-- Таблица -->
+        <ScrollViewer>
+        <DataGrid ItemsSource="{Binding Departments}"
+                  SelectedItem="{Binding SelectedDepartment}"
+                  IsReadOnly="True"
+                  AutoGenerateColumns="False">
+
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding DepartmentId}" Width="50"/>
+                <DataGridTextColumn Header="Название" Binding="{Binding DepartmentName}" Width="*"/>
+            </DataGrid.Columns>
+
+        </DataGrid>
+            </ScrollViewer>
+
+    </DockPanel>
+</Window>

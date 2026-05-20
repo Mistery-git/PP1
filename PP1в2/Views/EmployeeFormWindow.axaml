@@ -1,0 +1,137 @@
+<Window
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:sys="clr-namespace:System;assembly=mscorlib"
+    xmlns:AddHandler="clr-namespace:Avalonia.Interactivity;assembly=Avalonia.Interactivity"
+    x:Class="PP1b2.Views.EmployeeFormWindow"
+    Width="500" Height="1000"
+    Title="Сотрудник">
+
+    <Window.Resources>
+
+    <!-- Отдел -->
+    <DataTemplate x:Key="DepartmentTemplate">
+        <TextBlock Text="{Binding DepartmentName}"
+                   Width="280"
+                   />
+    </DataTemplate>
+
+    <!-- Образование -->
+    <DataTemplate x:Key="EducationTemplate">
+        <TextBlock Text="{Binding EducationName}"
+                   Width="280"/>
+    </DataTemplate>
+
+    <!-- Квалификация -->
+    <DataTemplate x:Key="QualificationTemplate">
+        <TextBlock Text="{Binding QualificationName}"
+                   />
+    </DataTemplate>
+
+    <!-- Адрес -->
+    <DataTemplate x:Key="AddressTemplate">
+        <TextBlock Text="{Binding FullAddress}"
+                   Width="280"/>
+    </DataTemplate>
+
+    <!-- Кабинет -->
+    <DataTemplate x:Key="CabinetTemplate">
+        <TextBlock Text="{Binding CabinetNumber}"/>
+    </DataTemplate>
+
+    <!-- Сотрудник (руководитель) -->
+    <DataTemplate x:Key="EmployeeTemplate">
+        <TextBlock Text="{Binding FullName}"
+                   Width="280"/>
+    </DataTemplate>
+
+</Window.Resources>
+
+    <ScrollViewer>
+        <StackPanel Margin="20" Spacing="10">
+
+    <TextBlock Text="ФИО"/>
+    <TextBox Text="{Binding FullName}" MaxLength="100"/>
+
+    <TextBlock Text="Дата рождения"/>
+    <DatePicker SelectedDate="{Binding BirthDate}"/>
+
+    <TextBlock Text="Дата приема"/>
+    <DatePicker SelectedDate="{Binding HireDate}"/>
+
+    <TextBlock Text="Пол"/>
+    <ComboBox ItemsSource="{Binding Genders}"
+              SelectedItem="{Binding Gender}"/>
+
+    <TextBlock Text="Отдел"/>
+    <ComboBox ItemsSource="{Binding Departments}"
+          SelectedItem="{Binding SelectedDepartment}"
+          ItemTemplate="{StaticResource DepartmentTemplate}"/>
+
+
+    <TextBlock Text="Должность"/>
+    <TextBox Text="{Binding Position}" MaxLength="100"/>
+
+    <TextBlock Text="Образование"/>
+    <ComboBox ItemsSource="{Binding Educations}"
+          SelectedItem="{Binding SelectedEducation}"
+          ItemTemplate="{StaticResource EducationTemplate}"/>
+
+
+    <TextBlock Text="Квалификация"/>
+<ComboBox ItemsSource="{Binding Qualifications}"
+          SelectedItem="{Binding SelectedQualification}"
+          Width="330">
+    <ComboBox.ItemTemplate>
+        <DataTemplate>
+            <TextBlock Text="{Binding QualificationName}"/>
+        </DataTemplate>
+    </ComboBox.ItemTemplate>
+</ComboBox>
+
+
+    <TextBlock Text="График работы"/>
+    <TextBox Text="{Binding WorkSchedule}"  MaxLength="50"/>
+
+    <TextBlock Text="Начальный стаж"/>
+    <TextBox Text="{Binding InitialExperienceText}" MaxLength="3"/>
+
+
+
+    <TextBlock Text="Руководитель"/>
+    <ComboBox ItemsSource="{Binding Employees}"
+          SelectedItem="{Binding SelectedSupervisor}"
+          ItemTemplate="{StaticResource EmployeeTemplate}"/>
+
+
+    <TextBlock Text="Адрес"/>
+    <ComboBox ItemsSource="{Binding Addresses}"
+          SelectedItem="{Binding SelectedAddress}"
+          ItemTemplate="{StaticResource AddressTemplate}"/>
+
+
+    <TextBlock Text="Кабинет"/>
+    <ComboBox ItemsSource="{Binding Cabinets}"
+          SelectedItem="{Binding SelectedCabinet}"
+          ItemTemplate="{StaticResource CabinetTemplate}"/>
+
+
+    <DockPanel Margin="0 20 0 0">
+
+    <Button Content="Отмена"
+            Command="{Binding CancelCommand}"
+            DockPanel.Dock="Right"
+            Margin="10 0 0 0"/>
+
+    <Button Content="Сохранить"
+            Command="{Binding SaveCommand}"
+            DockPanel.Dock="Left"
+            Margin="0 0 10 0"/>
+
+</DockPanel>
+
+
+</StackPanel>
+
+    </ScrollViewer>
+</Window>
