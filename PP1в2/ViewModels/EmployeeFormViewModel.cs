@@ -23,7 +23,6 @@ public partial class EmployeeFormViewModel : ObservableObject
     public bool IsEdit { get; }
     public int? EmployeeId { get; }
 
-    // Поля формы
     [ObservableProperty] private string fullName = "";
     [ObservableProperty] private DateTimeOffset? birthDate;
     [ObservableProperty] private DateTimeOffset? hireDate;
@@ -43,7 +42,6 @@ public partial class EmployeeFormViewModel : ObservableObject
     [ObservableProperty] private Address? selectedAddress;
     [ObservableProperty] private Cabinet? selectedCabinet;
 
-    // Справочники
     public ObservableCollection<Department> Departments { get; } = new();
     public ObservableCollection<Education> Educations { get; } = new();
     public ObservableCollection<Qualification> Qualifications { get; } = new();
@@ -68,7 +66,6 @@ public partial class EmployeeFormViewModel : ObservableObject
             await LoadEmployee(EmployeeId.Value);
     }
 
-    // Загрузка справочников
     private async Task LoadReferences()
     {
         Departments.Clear();
@@ -89,14 +86,12 @@ public partial class EmployeeFormViewModel : ObservableObject
 
         Employees.Clear();
 
-        // Добавляем пункт "Нет"
         Employees.Add(new Employee
         {
             EmployeeId = 0,
             FullName = "Нет"
         });
 
-        // Загружаем реальных сотрудников
         foreach (var emp in await _employeeService.GetAllEmployeesAsync())
             Employees.Add(emp);
     }
@@ -108,7 +103,6 @@ public partial class EmployeeFormViewModel : ObservableObject
     }
 
 
-    // Реакция на смену адреса
     partial void OnSelectedAddressChanged(Address? value)
     {
         LoadCabinets();
@@ -125,7 +119,6 @@ public partial class EmployeeFormViewModel : ObservableObject
             Cabinets.Add(c);
     }
 
-    // Загрузка сотрудника при редактировании
     private async Task LoadEmployee(int id)
     {
         var e = await _employeeService.GetEmployeeByIdAsync(id);
@@ -163,23 +156,15 @@ public partial class EmployeeFormViewModel : ObservableObject
     }
 
 
-
-
-
-    // Сохранение
     [RelayCommand]
     private async Task Save()
     {
-        // === ВАЛИДАЦИЯ ДАННЫХ ===
-
-        // FullName
         if (string.IsNullOrWhiteSpace(FullName) || FullName.Length < 3)
         {
             ShowError("ФИО должно содержать минимум 3 символа.");
             return;
         }
 
-        // BirthDate
         if (BirthDate == null)
         {
             ShowError("Дата рождения не указана.");
@@ -196,7 +181,6 @@ public partial class EmployeeFormViewModel : ObservableObject
             return;
         }
 
-        // HireDate
         if (HireDate == null)
         {
             ShowError("Дата приема на работу не указана.");
@@ -213,56 +197,48 @@ public partial class EmployeeFormViewModel : ObservableObject
             return;
         }
 
-        // Gender
         if (Gender != "M" && Gender != "F")
         {
             ShowError("Пол должен быть M или F.");
             return;
         }
 
-        // Department
         if (SelectedDepartment == null)
         {
             ShowError("Выберите отдел.");
             return;
         }
 
-        // Position
         if (string.IsNullOrWhiteSpace(Position) || Position.Length < 2)
         {
             ShowError("Должность должна содержать минимум 2 символа.");
             return;
         }
 
-        // Education
         if (SelectedEducation == null)
         {
             ShowError("Выберите образование.");
             return;
         }
 
-        // Qualification
         if (SelectedQualification == null)
         {
             ShowError("Выберите квалификацию.");
             return;
         }
 
-        // WorkSchedule
         if (string.IsNullOrWhiteSpace(WorkSchedule))
         {
             ShowError("Укажите график работы.");
             return;
         }
 
-        // Address
         if (SelectedAddress == null)
         {
             ShowError("Выберите адрес.");
             return;
         }
 
-        // Cabinet
         if (SelectedCabinet == null)
         {
             ShowError("Выберите кабинет.");
@@ -270,8 +246,6 @@ public partial class EmployeeFormViewModel : ObservableObject
         }
 
         
-
-        // InitialExperience
 
         if (!int.TryParse(InitialExperienceText, out var exp))
 
@@ -319,7 +293,6 @@ public partial class EmployeeFormViewModel : ObservableObject
         CloseWindow();
     }
 
-    // Закрытие окна
     [RelayCommand]
     private void Cancel()
     {
@@ -358,7 +331,7 @@ public partial class EmployeeFormViewModel : ObservableObject
             {
                 Text = message,
                 Margin = new Thickness(20),
-                TextWrapping = TextWrapping.Wrap // перенос строк
+                TextWrapping = TextWrapping.Wrap 
             }
         };
 
@@ -369,7 +342,6 @@ public partial class EmployeeFormViewModel : ObservableObject
         if (value == null)
             return;
 
-        // Будущее запрещено
         if (value > DateTimeOffset.Now)
         {
             ShowError("Дата рождения не может быть в будущем.");
@@ -377,7 +349,6 @@ public partial class EmployeeFormViewModel : ObservableObject
             return;
         }
 
-        // Возраст < 14 лет запрещён
         if (value > DateTimeOffset.Now.AddYears(-14))
         {
             ShowError("Возраст сотрудника должен быть не менее 14 лет.");
@@ -391,7 +362,6 @@ public partial class EmployeeFormViewModel : ObservableObject
         if (value == null)
             return;
 
-        // Будущее запрещено
         if (value > DateTimeOffset.Now)
         {
             ShowError("Дата приёма не может быть в будущем.");
@@ -399,7 +369,6 @@ public partial class EmployeeFormViewModel : ObservableObject
             return;
         }
 
-        // Нельзя раньше рождения
         if (BirthDate != null && value < BirthDate)
         {
             ShowError("Дата приёма не может быть раньше даты рождения.");
@@ -407,8 +376,6 @@ public partial class EmployeeFormViewModel : ObservableObject
             return;
         }
     }
-
-    
 
 
 }

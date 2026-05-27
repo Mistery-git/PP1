@@ -77,7 +77,6 @@ public partial class DepartmentViewModel : ObservableObject
             return;
         }
 
-        // Проверка уникальности
         if (Departments.Any(d => d.DepartmentName.ToLower() == name.ToLower()))
         {
             ShowError("Отдел с таким названием уже существует.");
@@ -116,14 +115,12 @@ public partial class DepartmentViewModel : ObservableObject
             return;
         }
 
-        // Если имя не изменилось
         if (name == SelectedDepartment.DepartmentName)
         {
             ShowError("Название отдела не изменилось.");
             return;
         }
 
-        // Проверка уникальности
         if (Departments.Any(d => d.DepartmentName.ToLower() == name.ToLower()))
         {
             ShowError("Отдел с таким названием уже существует.");
@@ -160,7 +157,6 @@ public partial class DepartmentViewModel : ObservableObject
         LoadDepartments();
     }
 
-    // Простое окно ввода текста
     private async Task<string?> ShowInput(string message, string? defaultValue = "", int maxLength = 100)
     {
         var lifetime = Application.Current.ApplicationLifetime as IClassicDesktopStyleApplicationLifetime;
@@ -221,7 +217,7 @@ public partial class DepartmentViewModel : ObservableObject
             {
                 Text = message,
                 Margin = new Thickness(20),
-                TextWrapping = TextWrapping.Wrap // перенос строк
+                TextWrapping = TextWrapping.Wrap 
             }
         };
 

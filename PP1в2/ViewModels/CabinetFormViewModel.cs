@@ -62,7 +62,6 @@ public partial class CabinetFormViewModel : ObservableObject
             return;
         }
 
-        // Номер кабинета
         if (string.IsNullOrWhiteSpace(CabinetNumber))
         {
             ShowError("Введите номер кабинета.");
@@ -75,14 +74,12 @@ public partial class CabinetFormViewModel : ObservableObject
             return;
         }
 
-        // Проверка формата номера (только буквы/цифры/дефис)
         if (!System.Text.RegularExpressions.Regex.IsMatch(CabinetNumber, @"^[a-zA-Z0-9\-]+$"))
         {
             ShowError("Номер кабинета может содержать только буквы, цифры и дефис.");
             return;
         }
 
-        // Название кабинета (необязательно)
         if (!string.IsNullOrWhiteSpace(CabinetName) && CabinetName.Length < 2)
         {
             ShowError("Название кабинета должно содержать минимум 2 символа.");
@@ -138,7 +135,7 @@ public partial class CabinetFormViewModel : ObservableObject
             {
                 Text = message,
                 Margin = new Thickness(20),
-                TextWrapping = TextWrapping.Wrap // перенос строк
+                TextWrapping = TextWrapping.Wrap 
             }
         };
 

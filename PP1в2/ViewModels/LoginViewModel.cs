@@ -50,14 +50,12 @@ public partial class LoginViewModel : ObservableObject
             return;
         }
 
-        // Проверяем пароль через BCrypt
         if (!BCrypt.Net.BCrypt.Verify(Password, user.PasswordHash))
         {
             ErrorMessage = "Неверный логин или пароль";
             return;
         }
 
-        // Успешный вход
         var main = new MainWindow();
         main.DataContext = new MainWindowViewModel(user);
         main.Show();

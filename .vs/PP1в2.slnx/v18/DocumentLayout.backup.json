@@ -3,24 +3,96 @@
   "WorkspaceRootPath": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\viewlocator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\viewlocator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\pp1b2.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
-      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\pp1b2.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\pp1b2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\pp1b2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\app.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\userformwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\userformwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\settingswindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\settingswindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\qualificationwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\qualificationwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\qualificationformwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\qualificationformwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
       "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\loginwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\loginwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\employeeformwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\employeeformwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\employeeformwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\employeeformwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\educationwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\educationwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\educationwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\educationwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\departmentwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\departmentwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\departmentwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\departmentwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\cabinetwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\cabinetwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\cabinetwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\cabinetwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\cabinetformwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\cabinetformwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\cabinetformwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\cabinetformwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\addresswindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\addresswindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\addresswindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\addresswindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\accessformwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\accessformwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\accessformwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\accessformwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\viewmodels\\userformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -33,6 +105,18 @@
     {
       "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\viewmodels\\qualificationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\viewmodels\\qualificationviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\viewmodels\\qualificationformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\viewmodels\\qualificationformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\viewmodels\\employeeformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -63,52 +147,84 @@
       "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\viewmodels\\accessformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\accessformwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
-      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\accessformwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\userformwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
-      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\userformwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\services\\referenceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\services\\referenceservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\settingswindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
-      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\settingswindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\services\\qualificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\services\\qualificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\qualificationwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
-      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\qualificationwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\services\\navigationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\services\\navigationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\qualificationformwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
-      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\qualificationformwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\loginwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
-      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\loginwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\services\\educationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\services\\educationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\employeeformwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
-      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\employeeformwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\services\\departmentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\educationwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
-      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\educationwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\services\\cabinetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\services\\cabinetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\departmentwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
-      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\departmentwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\services\\addressservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\services\\addressservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\cabinetwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
-      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\cabinetwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\services\\accessservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\services\\accessservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\cabinetformwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
-      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\cabinetformwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\models\\qualification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\models\\qualification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\views\\addresswindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
-      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\views\\addresswindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\models\\pdnaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\models\\pdnaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\models\\education.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\models\\education.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\models\\ecpaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\models\\ecpaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\models\\cabinet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\models\\cabinet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\models\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\models\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\pp1b2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\pp1b2.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|c:\\users\\mistery\\source\\repos\\pp1\u04322\\pp1\u04322\\pp1b2.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{384840E7-4481-E3CF-2601-B2D14A5E8A5D}|PP1\u04322\\PP1b2.csproj|solutionrelative:pp1\u04322\\pp1b2.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
     }
   ],
   "DocumentGroupContainers": [
@@ -118,17 +234,17 @@
       "DocumentGroups": [
         {
           "DockedHeight": 174,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 30,
               "Title": "EducationViewModel.cs",
               "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\EducationViewModel.cs",
               "RelativeDocumentMoniker": "PP1\u04322\\ViewModels\\EducationViewModel.cs",
               "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\EducationViewModel.cs",
               "RelativeToolTip": "PP1\u04322\\ViewModels\\EducationViewModel.cs",
-              "ViewState": "AgIAAKEAAAAAAAAAAAAxwL8AAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAOEAAAAAAAAAAAAmwIEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-19T20:26:53.639Z",
               "IsPinned": true,
@@ -136,16 +252,54 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 27,
               "Title": "MainWindowViewModel.cs",
               "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\MainWindowViewModel.cs",
               "RelativeDocumentMoniker": "PP1\u04322\\ViewModels\\MainWindowViewModel.cs",
               "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\MainWindowViewModel.cs",
               "RelativeToolTip": "PP1\u04322\\ViewModels\\MainWindowViewModel.cs",
-              "ViewState": "AgIAACMAAAAAAAAAAADwvy8AAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAFoCAAAAAAAAAAAswHMCAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-18T18:20:21.699Z",
               "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ViewLocator.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewLocator.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\ViewLocator.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewLocator.cs",
+              "RelativeToolTip": "PP1\u04322\\ViewLocator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:52:22.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Program.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Program.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Program.cs",
+              "RelativeToolTip": "PP1\u04322\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:52:20.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.axaml",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\App.axaml",
+              "RelativeDocumentMoniker": "PP1\u04322\\App.axaml",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\App.axaml",
+              "RelativeToolTip": "PP1\u04322\\App.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-27T16:52:16.801Z",
               "EditorCaption": ""
             },
             {
@@ -161,202 +315,8 @@
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "DepartmentViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\DepartmentViewModel.cs",
-              "RelativeDocumentMoniker": "PP1\u04322\\ViewModels\\DepartmentViewModel.cs",
-              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\DepartmentViewModel.cs",
-              "RelativeToolTip": "PP1\u04322\\ViewModels\\DepartmentViewModel.cs",
-              "ViewState": "AgIAALwAAAAAAAAAAAAxwOAAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-19T20:26:41.018Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Employee.cs",
-              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Models\\Employee.cs",
-              "RelativeDocumentMoniker": "PP1\u04322\\Models\\Employee.cs",
-              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Models\\Employee.cs",
-              "RelativeToolTip": "PP1\u04322\\Models\\Employee.cs",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAywAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-20T14:04:39.831Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "QualificationViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\QualificationViewModel.cs",
-              "RelativeDocumentMoniker": "PP1\u04322\\ViewModels\\QualificationViewModel.cs",
-              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\QualificationViewModel.cs",
-              "RelativeToolTip": "PP1\u04322\\ViewModels\\QualificationViewModel.cs",
-              "ViewState": "AgIAAGkAAAAAAAAAAAAYwIAAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-19T20:27:43.775Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "MainWindow.axaml",
-              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\MainWindow.axaml",
-              "RelativeDocumentMoniker": "PP1\u04322\\Views\\MainWindow.axaml",
-              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\MainWindow.axaml",
-              "RelativeToolTip": "PP1\u04322\\Views\\MainWindow.axaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-05-18T19:07:14.148Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "PP1b2",
-              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\PP1b2.csproj",
-              "RelativeDocumentMoniker": "PP1\u04322\\PP1b2.csproj",
-              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\PP1b2.csproj",
-              "RelativeToolTip": "PP1\u04322\\PP1b2.csproj",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-05-19T16:00:24.581Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "PP1b2",
-              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\PP1b2.csproj",
-              "RelativeDocumentMoniker": "PP1\u04322\\PP1b2.csproj",
-              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\PP1b2.csproj",
-              "RelativeToolTip": "PP1\u04322\\PP1b2.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-05-20T15:30:05.838Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "UserFormViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\UserFormViewModel.cs",
-              "RelativeDocumentMoniker": "PP1\u04322\\ViewModels\\UserFormViewModel.cs",
-              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\UserFormViewModel.cs",
-              "RelativeToolTip": "PP1\u04322\\ViewModels\\UserFormViewModel.cs",
-              "ViewState": "AgIAABABAAAAAAAAAAAUwDYBAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-19T20:27:57.438Z",
-              "EditorCaption": ""
-            },
-            {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "SettingsViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\SettingsViewModel.cs",
-              "RelativeDocumentMoniker": "PP1\u04322\\ViewModels\\SettingsViewModel.cs",
-              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\SettingsViewModel.cs",
-              "RelativeToolTip": "PP1\u04322\\ViewModels\\SettingsViewModel.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-19T20:27:52.87Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "CabinetFormViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\CabinetFormViewModel.cs",
-              "RelativeDocumentMoniker": "PP1\u04322\\ViewModels\\CabinetFormViewModel.cs",
-              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\CabinetFormViewModel.cs",
-              "RelativeToolTip": "PP1\u04322\\ViewModels\\CabinetFormViewModel.cs",
-              "ViewState": "AgIAAHAAAAAAAAAAAAAIwI0AAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-19T20:21:08.44Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "EmployeeFormViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\EmployeeFormViewModel.cs",
-              "RelativeDocumentMoniker": "PP1\u04322\\ViewModels\\EmployeeFormViewModel.cs",
-              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\EmployeeFormViewModel.cs",
-              "RelativeToolTip": "PP1\u04322\\ViewModels\\EmployeeFormViewModel.cs",
-              "ViewState": "AgIAAEQBAAAAAAAAAAAqwGkBAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-18T17:40:33.172Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "AccessFormViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\AccessFormViewModel.cs",
-              "RelativeDocumentMoniker": "PP1\u04322\\ViewModels\\AccessFormViewModel.cs",
-              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\AccessFormViewModel.cs",
-              "RelativeToolTip": "PP1\u04322\\ViewModels\\AccessFormViewModel.cs",
-              "ViewState": "AgIAAHYAAAAAAAAAAAAIwJMAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-19T20:22:34.452Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "UserFormWindow.axaml",
-              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\UserFormWindow.axaml",
-              "RelativeDocumentMoniker": "PP1\u04322\\Views\\UserFormWindow.axaml",
-              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\UserFormWindow.axaml",
-              "RelativeToolTip": "PP1\u04322\\Views\\UserFormWindow.axaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-05-19T20:21:58.845Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "SettingsWindow.axaml",
-              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\SettingsWindow.axaml",
-              "RelativeDocumentMoniker": "PP1\u04322\\Views\\SettingsWindow.axaml",
-              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\SettingsWindow.axaml",
-              "RelativeToolTip": "PP1\u04322\\Views\\SettingsWindow.axaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-05-19T20:21:57.068Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "QualificationWindow.axaml",
-              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\QualificationWindow.axaml",
-              "RelativeDocumentMoniker": "PP1\u04322\\Views\\QualificationWindow.axaml",
-              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\QualificationWindow.axaml",
-              "RelativeToolTip": "PP1\u04322\\Views\\QualificationWindow.axaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-05-19T20:21:53.902Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "CabinetViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\CabinetViewModel.cs",
-              "RelativeDocumentMoniker": "PP1\u04322\\ViewModels\\CabinetViewModel.cs",
-              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\CabinetViewModel.cs",
-              "RelativeToolTip": "PP1\u04322\\ViewModels\\CabinetViewModel.cs",
-              "ViewState": "AgIAAHwAAAAAAAAAAAAmwJ4AAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-18T18:52:45.806Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
               "Title": "QualificationFormWindow.axaml",
               "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\QualificationFormWindow.axaml",
               "RelativeDocumentMoniker": "PP1\u04322\\Views\\QualificationFormWindow.axaml",
@@ -368,7 +328,55 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 5,
+              "Title": "QualificationWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\QualificationWindow.axaml",
+              "RelativeDocumentMoniker": "PP1\u04322\\Views\\QualificationWindow.axaml",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\QualificationWindow.axaml",
+              "RelativeToolTip": "PP1\u04322\\Views\\QualificationWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-19T20:21:53.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SettingsWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\SettingsWindow.axaml",
+              "RelativeDocumentMoniker": "PP1\u04322\\Views\\SettingsWindow.axaml",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\SettingsWindow.axaml",
+              "RelativeToolTip": "PP1\u04322\\Views\\SettingsWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-19T20:21:57.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserFormWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\UserFormWindow.axaml",
+              "RelativeDocumentMoniker": "PP1\u04322\\Views\\UserFormWindow.axaml",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\UserFormWindow.axaml",
+              "RelativeToolTip": "PP1\u04322\\Views\\UserFormWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-19T20:21:58.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "PP1\u04322\\Views\\MainWindow.axaml",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\MainWindow.axaml",
+              "RelativeToolTip": "PP1\u04322\\Views\\MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-18T19:07:14.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "LoginWindow.axaml",
               "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\LoginWindow.axaml",
               "RelativeDocumentMoniker": "PP1\u04322\\Views\\LoginWindow.axaml",
@@ -380,20 +388,59 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "AddressViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\AddressViewModel.cs",
-              "RelativeDocumentMoniker": "PP1\u04322\\ViewModels\\AddressViewModel.cs",
-              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\AddressViewModel.cs",
-              "RelativeToolTip": "PP1\u04322\\ViewModels\\AddressViewModel.cs",
-              "ViewState": "AgIAAIwAAAAAAAAAAAAxwKEAAAANAAAAAAAAAA==",
+              "DocumentIndex": 9,
+              "Title": "EmployeeFormWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\EmployeeFormWindow.axaml.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Views\\EmployeeFormWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\EmployeeFormWindow.axaml.cs",
+              "RelativeToolTip": "PP1\u04322\\Views\\EmployeeFormWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-18T18:36:01.599Z",
+              "WhenOpened": "2026-05-27T16:51:42.498Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 11,
+              "Title": "EducationWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\EducationWindow.axaml.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Views\\EducationWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\EducationWindow.axaml.cs",
+              "RelativeToolTip": "PP1\u04322\\Views\\EducationWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:51:28.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DepartmentWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\DepartmentWindow.axaml.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Views\\DepartmentWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\DepartmentWindow.axaml.cs",
+              "RelativeToolTip": "PP1\u04322\\Views\\DepartmentWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:51:19.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CabinetWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\CabinetWindow.axaml.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Views\\CabinetWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\CabinetWindow.axaml.cs",
+              "RelativeToolTip": "PP1\u04322\\Views\\CabinetWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:51:12.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "EmployeeFormWindow.axaml",
               "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\EmployeeFormWindow.axaml",
               "RelativeDocumentMoniker": "PP1\u04322\\Views\\EmployeeFormWindow.axaml",
@@ -405,19 +452,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "AccessFormWindow.axaml",
-              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\AccessFormWindow.axaml",
-              "RelativeDocumentMoniker": "PP1\u04322\\Views\\AccessFormWindow.axaml",
-              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\AccessFormWindow.axaml",
-              "RelativeToolTip": "PP1\u04322\\Views\\AccessFormWindow.axaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-05-19T20:20:14.837Z",
+              "DocumentIndex": 17,
+              "Title": "CabinetFormWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\CabinetFormWindow.axaml.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Views\\CabinetFormWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\CabinetFormWindow.axaml.cs",
+              "RelativeToolTip": "PP1\u04322\\Views\\CabinetFormWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:50:58.73Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 12,
               "Title": "EducationWindow.axaml",
               "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\EducationWindow.axaml",
               "RelativeDocumentMoniker": "PP1\u04322\\Views\\EducationWindow.axaml",
@@ -429,7 +477,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 19,
+              "Title": "AddressWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\AddressWindow.axaml.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Views\\AddressWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\AddressWindow.axaml.cs",
+              "RelativeToolTip": "PP1\u04322\\Views\\AddressWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:50:53.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "DepartmentWindow.axaml",
               "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\DepartmentWindow.axaml",
               "RelativeDocumentMoniker": "PP1\u04322\\Views\\DepartmentWindow.axaml",
@@ -441,7 +502,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 21,
+              "Title": "AccessFormWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\AccessFormWindow.axaml.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Views\\AccessFormWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\AccessFormWindow.axaml.cs",
+              "RelativeToolTip": "PP1\u04322\\Views\\AccessFormWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:50:44.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
               "Title": "CabinetWindow.axaml",
               "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\CabinetWindow.axaml",
               "RelativeDocumentMoniker": "PP1\u04322\\Views\\CabinetWindow.axaml",
@@ -453,7 +527,45 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 23,
+              "Title": "UserFormViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\UserFormViewModel.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\ViewModels\\UserFormViewModel.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\UserFormViewModel.cs",
+              "RelativeToolTip": "PP1\u04322\\ViewModels\\UserFormViewModel.cs",
+              "ViewState": "AgIAADkBAAAAAAAAAAAowB0BAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T20:27:57.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CabinetFormWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\CabinetFormWindow.axaml",
+              "RelativeDocumentMoniker": "PP1\u04322\\Views\\CabinetFormWindow.axaml",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\CabinetFormWindow.axaml",
+              "RelativeToolTip": "PP1\u04322\\Views\\CabinetFormWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-18T18:53:32.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SettingsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\SettingsViewModel.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\ViewModels\\SettingsViewModel.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\SettingsViewModel.cs",
+              "RelativeToolTip": "PP1\u04322\\ViewModels\\SettingsViewModel.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAiwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T20:27:52.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
               "Title": "AddressWindow.axaml",
               "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\AddressWindow.axaml",
               "RelativeDocumentMoniker": "PP1\u04322\\Views\\AddressWindow.axaml",
@@ -466,13 +578,393 @@
             {
               "$type": "Document",
               "DocumentIndex": 25,
-              "Title": "CabinetFormWindow.axaml",
-              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\CabinetFormWindow.axaml",
-              "RelativeDocumentMoniker": "PP1\u04322\\Views\\CabinetFormWindow.axaml",
-              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\CabinetFormWindow.axaml",
-              "RelativeToolTip": "PP1\u04322\\Views\\CabinetFormWindow.axaml",
+              "Title": "QualificationViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\QualificationViewModel.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\ViewModels\\QualificationViewModel.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\QualificationViewModel.cs",
+              "RelativeToolTip": "PP1\u04322\\ViewModels\\QualificationViewModel.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAQwIEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T20:27:43.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AccessFormWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\AccessFormWindow.axaml",
+              "RelativeDocumentMoniker": "PP1\u04322\\Views\\AccessFormWindow.axaml",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Views\\AccessFormWindow.axaml",
+              "RelativeToolTip": "PP1\u04322\\Views\\AccessFormWindow.axaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-05-18T18:53:32.842Z",
+              "WhenOpened": "2026-05-19T20:20:14.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "QualificationFormViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\QualificationFormViewModel.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\ViewModels\\QualificationFormViewModel.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\QualificationFormViewModel.cs",
+              "RelativeToolTip": "PP1\u04322\\ViewModels\\QualificationFormViewModel.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAIwIkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:48:54.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "PP1\u04322\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAgwDkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:47:02.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CabinetViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\CabinetViewModel.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\ViewModels\\CabinetViewModel.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\CabinetViewModel.cs",
+              "RelativeToolTip": "PP1\u04322\\ViewModels\\CabinetViewModel.cs",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAUwGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T18:52:45.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CabinetFormViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\CabinetFormViewModel.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\ViewModels\\CabinetFormViewModel.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\CabinetFormViewModel.cs",
+              "RelativeToolTip": "PP1\u04322\\ViewModels\\CabinetFormViewModel.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAkwIkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T20:21:08.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DepartmentViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\DepartmentViewModel.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\ViewModels\\DepartmentViewModel.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\DepartmentViewModel.cs",
+              "RelativeToolTip": "PP1\u04322\\ViewModels\\DepartmentViewModel.cs",
+              "ViewState": "AgIAAMUAAAAAAAAAAAAxwJ4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T20:26:41.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "EmployeeFormViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\EmployeeFormViewModel.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\ViewModels\\EmployeeFormViewModel.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\EmployeeFormViewModel.cs",
+              "RelativeToolTip": "PP1\u04322\\ViewModels\\EmployeeFormViewModel.cs",
+              "ViewState": "AgIAAF8BAAAAAAAAAAAswHoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T17:40:33.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AddressViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\AddressViewModel.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\ViewModels\\AddressViewModel.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\AddressViewModel.cs",
+              "RelativeToolTip": "PP1\u04322\\ViewModels\\AddressViewModel.cs",
+              "ViewState": "AgIAAMMAAAAAAAAAAAAmwGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T18:36:01.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AccessFormViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\AccessFormViewModel.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\ViewModels\\AccessFormViewModel.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\ViewModels\\AccessFormViewModel.cs",
+              "RelativeToolTip": "PP1\u04322\\ViewModels\\AccessFormViewModel.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAA3wGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T20:22:34.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Services\\UserService.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Services\\UserService.cs",
+              "RelativeToolTip": "PP1\u04322\\Services\\UserService.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAwwIUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:42:31.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "NavigationService.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Services\\NavigationService.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Services\\NavigationService.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Services\\NavigationService.cs",
+              "RelativeToolTip": "PP1\u04322\\Services\\NavigationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:41:51.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "QualificationService.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Services\\QualificationService.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Services\\QualificationService.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Services\\QualificationService.cs",
+              "RelativeToolTip": "PP1\u04322\\Services\\QualificationService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAgwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:41:53.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ReferenceService.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Services\\ReferenceService.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Services\\ReferenceService.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Services\\ReferenceService.cs",
+              "RelativeToolTip": "PP1\u04322\\Services\\ReferenceService.cs",
+              "ViewState": "AgIAABkBAAAAAAAAAAAUwMMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:42:04.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Services\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "PP1\u04322\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAQwOYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:41:16.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "EducationService.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Services\\EducationService.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Services\\EducationService.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Services\\EducationService.cs",
+              "RelativeToolTip": "PP1\u04322\\Services\\EducationService.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAgwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:40:49.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "DepartmentService.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Services\\DepartmentService.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Services\\DepartmentService.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Services\\DepartmentService.cs",
+              "RelativeToolTip": "PP1\u04322\\Services\\DepartmentService.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAuwEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:40:38.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "CabinetService.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Services\\CabinetService.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Services\\CabinetService.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Services\\CabinetService.cs",
+              "RelativeToolTip": "PP1\u04322\\Services\\CabinetService.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAuwF4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:40:24.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AddressService.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Services\\AddressService.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Services\\AddressService.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Services\\AddressService.cs",
+              "RelativeToolTip": "PP1\u04322\\Services\\AddressService.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAuwEYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:40:13.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Qualification.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Models\\Qualification.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Models\\Qualification.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Models\\Qualification.cs",
+              "RelativeToolTip": "PP1\u04322\\Models\\Qualification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:39:41.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "PdnAccess.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Models\\PdnAccess.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Models\\PdnAccess.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Models\\PdnAccess.cs",
+              "RelativeToolTip": "PP1\u04322\\Models\\PdnAccess.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:39:39.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Education.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Models\\Education.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Models\\Education.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Models\\Education.cs",
+              "RelativeToolTip": "PP1\u04322\\Models\\Education.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:39:34.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "EcpAccess.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Models\\EcpAccess.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Models\\EcpAccess.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Models\\EcpAccess.cs",
+              "RelativeToolTip": "PP1\u04322\\Models\\EcpAccess.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:39:33.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Models\\Department.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Models\\Department.cs",
+              "RelativeToolTip": "PP1\u04322\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:39:32.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "AccessService.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Services\\AccessService.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Services\\AccessService.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Services\\AccessService.cs",
+              "RelativeToolTip": "PP1\u04322\\Services\\AccessService.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAwwGcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T15:01:48.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "Cabinet.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Models\\Cabinet.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Models\\Cabinet.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Models\\Cabinet.cs",
+              "RelativeToolTip": "PP1\u04322\\Models\\Cabinet.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:39:30.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "Address.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Models\\Address.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Models\\Address.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Models\\Address.cs",
+              "RelativeToolTip": "PP1\u04322\\Models\\Address.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T16:39:28.337Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "PP1\u04322\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\Models\\Employee.cs",
+              "RelativeToolTip": "PP1\u04322\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T14:04:39.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "PP1b2",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\PP1b2.csproj",
+              "RelativeDocumentMoniker": "PP1\u04322\\PP1b2.csproj",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\PP1b2.csproj",
+              "RelativeToolTip": "PP1\u04322\\PP1b2.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-19T16:00:24.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "PP1b2.csproj",
+              "DocumentMoniker": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\PP1b2.csproj",
+              "RelativeDocumentMoniker": "PP1\u04322\\PP1b2.csproj",
+              "ToolTip": "C:\\Users\\mistery\\source\\repos\\PP1\u04322\\PP1\u04322\\PP1b2.csproj",
+              "RelativeToolTip": "PP1\u04322\\PP1b2.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-20T15:30:05.838Z",
               "EditorCaption": ""
             }
           ]

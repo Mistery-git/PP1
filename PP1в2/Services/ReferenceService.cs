@@ -142,7 +142,7 @@ public class ReferenceService
 
         return list;
     }
-    // Получить название отдела по ID
+    
     public async Task<string?> GetDepartmentName(int? id)
     {
         if (id == null) return "";
@@ -160,7 +160,6 @@ public class ReferenceService
         return result?.ToString();
     }
 
-    // Получить название кабинета по ID
     public async Task<string?> GetCabinetName(int? id)
     {
         if (id == null) return "";
@@ -178,7 +177,6 @@ public class ReferenceService
         return result?.ToString();
     }
 
-    // Получить название образования по ID
     public async Task<string?> GetEducationName(int? id)
     {
         if (id == null) return "";
@@ -196,7 +194,6 @@ public class ReferenceService
         return result?.ToString();
     }
 
-    // Получить название квалификации по ID
     public async Task<string?> GetQualificationName(int? id)
     {
         if (id == null) return "";

@@ -19,19 +19,15 @@ public partial class UserFormViewModel : ObservableObject
     private readonly UserService _userService = new();
     private readonly EmployeeService _employeeService = new();
 
-    // Список сотрудников
     public ObservableCollection<Employee> Employees { get; } = new();
 
-    // Режимы работы
     public ObservableCollection<string> Modes { get; } =
         new() { "Добавить", "Изменить", "Удалить" };
 
     [ObservableProperty] private string selectedMode = "Добавить";
 
-    // Выбранный сотрудник
     [ObservableProperty] private Employee? selectedEmployee;
 
-    // Поля user
     [ObservableProperty] private string login = "";
     [ObservableProperty] private string password = "";
     [ObservableProperty] private string role = "user";
@@ -44,8 +40,6 @@ public partial class UserFormViewModel : ObservableObject
     {
         LoadEmployees();
     }
-
-    // Текст кнопки
     public string ActionButtonText =>
         SelectedMode switch
         {
@@ -59,7 +53,6 @@ public partial class UserFormViewModel : ObservableObject
     {
         OnPropertyChanged(nameof(ActionButtonText));
 
-        // При смене режима очищаем поля, если не "Изменить"
         if (SelectedMode != "Изменить")
         {
             Login = "";
@@ -68,12 +61,10 @@ public partial class UserFormViewModel : ObservableObject
             IsActive = true;
         }
 
-        // Если сотрудник выбран — обновляем данные
         if (SelectedEmployee != null)
             OnSelectedEmployeeChanged(SelectedEmployee);
     }
 
-    // Загрузка списка сотрудников
     private async void LoadEmployees()
     {
         Employees.Clear();
@@ -89,7 +80,6 @@ public partial class UserFormViewModel : ObservableObject
         }
     }
 
-    // При выборе сотрудника
     partial void OnSelectedEmployeeChanged(Employee? value)
     {
         if (value == null)
@@ -101,7 +91,6 @@ public partial class UserFormViewModel : ObservableObject
         }
         else
         {
-            // При добавлении и удалении — поля пустые
             Login = "";
             Password = "";
             Role = "user";
@@ -128,7 +117,6 @@ public partial class UserFormViewModel : ObservableObject
         IsActive = user.IsActive;
     }
 
-    // Универсальная кнопка
     [RelayCommand]
     private async Task Action()
     {
@@ -138,7 +126,6 @@ public partial class UserFormViewModel : ObservableObject
             await Save();
     }
 
-    // Сохранение
     private async Task Save()
     {
         if (SelectedEmployee == null)
@@ -147,7 +134,6 @@ public partial class UserFormViewModel : ObservableObject
             return;
         }
 
-        // Проверка: у сотрудника уже есть учётка
         if (SelectedMode == "Добавить")
         {
             if (await _userService.UserExistsAsync(SelectedEmployee.EmployeeId))
@@ -157,7 +143,6 @@ public partial class UserFormViewModel : ObservableObject
             }
         }
 
-        // Логин
         if (string.IsNullOrWhiteSpace(Login) || Login.Length < 3)
         {
             ShowError("Логин должен содержать минимум 3 символа.");
@@ -170,7 +155,6 @@ public partial class UserFormViewModel : ObservableObject
             return;
         }
 
-        // Проверка уникальности логина
         if (SelectedMode == "Добавить")
         {
             var existing = await _userService.GetUserByLoginAsync(Login);
@@ -181,7 +165,6 @@ public partial class UserFormViewModel : ObservableObject
             }
         }
 
-        // Пароль
         if (SelectedMode == "Добавить")
         {
             if (string.IsNullOrWhiteSpace(Password) || Password.Length < 6)
@@ -222,7 +205,6 @@ public partial class UserFormViewModel : ObservableObject
         CloseWindow();
     }
 
-    // Удаление
     private async Task Delete()
     {
         if (SelectedEmployee == null)
@@ -238,21 +220,18 @@ public partial class UserFormViewModel : ObservableObject
             return;
         }
 
-        // Проверка логина
         if (string.IsNullOrWhiteSpace(Login))
         {
             ShowError("Введите логин для подтверждения удаления.");
             return;
         }
 
-        // Проверка пароля
         if (string.IsNullOrWhiteSpace(Password))
         {
             ShowError("Введите пароль для подтверждения удаления.");
             return;
         }
 
-        // Проверка корректности логина и пароля
         var user = await _userService.GetUserByEmployeeIdAsync(SelectedEmployee.EmployeeId);
 
         if (user == null || user.Login != Login || user.PasswordHash != Password)
@@ -261,7 +240,6 @@ public partial class UserFormViewModel : ObservableObject
             return;
         }
 
-        // Подтверждение
         bool confirm = await ShowConfirm($"Удалить пользователя:\n{SelectedEmployee.FullName}?");
         if (!confirm)
             return;
@@ -273,8 +251,6 @@ public partial class UserFormViewModel : ObservableObject
         CloseWindow();
     }
 
-
-    // Закрытие окна
     private void CloseWindow()
     {
         var lifetime = Application.Current.ApplicationLifetime as IClassicDesktopStyleApplicationLifetime;
@@ -307,7 +283,7 @@ public partial class UserFormViewModel : ObservableObject
             {
                 Text = message,
                 Margin = new Thickness(20),
-                TextWrapping = TextWrapping.Wrap // перенос строк
+                TextWrapping = TextWrapping.Wrap 
             }
         };
 

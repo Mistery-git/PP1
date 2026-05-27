@@ -7,7 +7,6 @@
 
     <DockPanel Margin="10">
 
-        <!-- Кнопки сверху -->
         <Grid DockPanel.Dock="Top"
               ColumnDefinitions="*, *, *"
               Margin="0 0 0 10">
@@ -32,7 +31,6 @@
 
         </Grid>
 
-        <!-- Таблица -->
         <ScrollViewer>
         <DataGrid ItemsSource="{Binding Addresses}"
                   SelectedItem="{Binding SelectedAddress}"

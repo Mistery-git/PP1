@@ -82,3 +82,4 @@ C:\Users\mistery\source\repos\PP1в2\PP1в2\bin\Debug\net8.0\BCrypt-Net-Next.dll
 C:\Users\mistery\source\repos\PP1в2\PP1в2\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
 C:\Users\mistery\source\repos\PP1в2\PP1в2\bin\Debug\net8.0\DocumentFormat.OpenXml.Framework.dll
 C:\Users\mistery\source\repos\PP1в2\PP1в2\bin\Debug\net8.0\System.IO.Packaging.dll
+C:\Users\mistery\source\repos\PP1в2\PP1в2\obj\Debug\net8.0\PP1b2.sourcelink.json

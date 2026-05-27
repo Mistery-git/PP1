@@ -23,7 +23,6 @@ public class EmployeeService
     }
 
 
-    // Загрузка всех сотрудников (краткая информация)
     public async Task<List<Employee>> GetAllEmployeesAsync()
     {
         var list = new List<Employee>();
@@ -63,7 +62,6 @@ public class EmployeeService
                 CabinetId = reader.IsDBNull(13) ? null : reader.GetInt32(13)
             };
 
-            // ⭐ ДОБАВЛЯЕМ ЭТО ЗДЕСЬ
             emp.DepartmentName = emp.DepartmentId == null ? "" : await _referenceService.GetDepartmentName(emp.DepartmentId);
             emp.CabinetName = emp.CabinetId == null ? "" : await _referenceService.GetCabinetName(emp.CabinetId);
             emp.EducationName = emp.EducationId == null ? "" : await _referenceService.GetEducationName(emp.EducationId);
@@ -82,7 +80,6 @@ public class EmployeeService
         return list;
     }
 
-    // Загрузка одного сотрудника по ID
     public async Task<Employee?> GetEmployeeByIdAsync(int id)
     {
         using var conn = GetConnection();
@@ -123,7 +120,6 @@ WHERE employeeid = @id
         };
     }
 
-    // Добавление нового сотрудника
     public async Task AddEmployeeAsync(Employee e)
     {
         using var conn = GetConnection();
@@ -161,7 +157,6 @@ WHERE employeeid = @id
     }
 
 
-    // Обновление сотрудника
     public async Task UpdateEmployeeAsync(Employee e)
     {
         using var conn = GetConnection();
@@ -193,13 +188,11 @@ WHERE employeeid = @id
         await cmd.ExecuteNonQueryAsync();
     }
 
-    // Удаление сотрудника
     public async Task DeleteEmployeeAsync(int id)
     {
         using var conn = GetConnection();
         await conn.OpenAsync();
 
-        // 1. Проверка: есть ли useraccount
         var checkUserCmd = new NpgsqlCommand(
             "SELECT COUNT(*) FROM useraccount WHERE employeeid = @id",
             conn);
@@ -211,7 +204,6 @@ WHERE employeeid = @id
         if (userCount > 0)
             throw new InvalidOperationException("Нельзя удалить сотрудника, у которого есть учетная запись пользователя.");
 
-        // 2. Проверка: есть ли допуски
         async Task<long> CheckAccess(string table)
         {
             var cmd = new NpgsqlCommand($"SELECT COUNT(*) FROM {table} WHERE employeeid = @id", conn);
@@ -226,8 +218,6 @@ WHERE employeeid = @id
             throw new InvalidOperationException("Нельзя удалить сотрудника, у которого есть зарегистрированные допуски.");
         }
 
-
-        // 3. Проверка: является ли сотрудник руководителем
         var checkSupervisorCmd = new NpgsqlCommand(
             "SELECT COUNT(*) FROM employee WHERE supervisorid = @id",
             conn);
@@ -239,7 +229,6 @@ WHERE employeeid = @id
         if (supervisorCount > 0)
             throw new InvalidOperationException("Нельзя удалить сотрудника, который является руководителем других сотрудников.");
 
-        // 4. Удаление сотрудника
         var cmd = new NpgsqlCommand(
             "DELETE FROM employee WHERE employeeid=@id",
             conn);

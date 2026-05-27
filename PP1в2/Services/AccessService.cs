@@ -11,9 +11,7 @@ public class AccessService
 
     private NpgsqlConnection GetConnection() => new(_connectionString);
 
-    // -----------------------------
-    // ЗАГРУЗКА ДОПУСКОВ СОТРУДНИКА
-    // -----------------------------
+  
     public async Task<EcpAccess?> GetEcpAsync(int employeeId)
     {
         using var conn = GetConnection();
@@ -80,15 +78,12 @@ public class AccessService
         };
     }
 
-    // -----------------------------
-    // СОХРАНЕНИЕ ДОПУСКОВ
-    // -----------------------------
+    
     public async Task SaveEcpAsync(int employeeId, bool granted)
     {
         using var conn = GetConnection();
         await conn.OpenAsync();
 
-        // Проверяем, есть ли запись
         var existsCmd = new NpgsqlCommand(
             "SELECT COUNT(*) FROM ecpaccess WHERE employeeid=@e", conn);
         existsCmd.Parameters.AddWithValue("e", employeeId);
@@ -97,7 +92,7 @@ public class AccessService
 
         if (count == 0)
         {
-            // INSERT
+            
             var insert = new NpgsqlCommand(
                 "INSERT INTO ecpaccess(employeeid, isgranted) VALUES (@e, @g)", conn);
             insert.Parameters.AddWithValue("e", employeeId);
@@ -106,7 +101,7 @@ public class AccessService
         }
         else
         {
-            // UPDATE
+           
             var update = new NpgsqlCommand(
                 "UPDATE ecpaccess SET isgranted=@g WHERE employeeid=@e", conn);
             update.Parameters.AddWithValue("e", employeeId);

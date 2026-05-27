@@ -41,7 +41,7 @@ public class AddressService
         using var conn = GetConnection();
         await conn.OpenAsync();
 
-        // 1. Проверка: есть ли кабинеты по этому адресу
+       
         var checkCabinetsCmd = new NpgsqlCommand(
             "SELECT COUNT(*) FROM cabinet WHERE addressid = @id",
             conn);
@@ -53,7 +53,7 @@ public class AddressService
         if (cabinetCount > 0)
             throw new InvalidOperationException("Нельзя удалить адрес, к которому привязаны кабинеты.");
 
-        // 2. Проверка: есть ли сотрудники, привязанные к кабинетам этого адреса
+        
         var checkEmployeesCmd = new NpgsqlCommand(
             @"SELECT COUNT(*) 
           FROM employee e
@@ -68,7 +68,7 @@ public class AddressService
         if (employeeCount > 0)
             throw new InvalidOperationException("Нельзя удалить адрес, к которому привязаны сотрудники.");
 
-        // 3. Удаление адреса
+        
         var cmd = new NpgsqlCommand(
             "DELETE FROM address WHERE addressid=@id",
             conn);

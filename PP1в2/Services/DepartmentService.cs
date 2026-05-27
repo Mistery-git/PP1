@@ -41,7 +41,7 @@ public class DepartmentService
         using var conn = GetConnection();
         await conn.OpenAsync();
 
-        // 1. Проверка: используется ли отдел сотрудниками
+       
         var checkCmd = new NpgsqlCommand(
             "SELECT COUNT(*) FROM employee WHERE departmentid = @id",
             conn);
@@ -53,7 +53,6 @@ public class DepartmentService
         if (count > 0)
             throw new InvalidOperationException("Нельзя удалить отдел, который используется сотрудниками.");
 
-        // 2. Удаление отдела
         var cmd = new NpgsqlCommand(
             "DELETE FROM department WHERE departmentid=@id",
             conn);

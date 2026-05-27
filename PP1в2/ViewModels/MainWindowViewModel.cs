@@ -32,7 +32,6 @@ public partial class MainWindowViewModel : ObservableObject
 
     [ObservableProperty] private string selectedSortOption;
 
-    // Роль пользователя
     public string Role { get; }
     public int CurrentEmployeeId { get; }
 
@@ -63,7 +62,6 @@ public partial class MainWindowViewModel : ObservableObject
         {
             var mainPart = doc.AddMainDocumentPart();
 
-            // Альбомная ориентация
             var sectionProps = new SectionProperties(
                 new PageSize
                 {
@@ -75,13 +73,9 @@ public partial class MainWindowViewModel : ObservableObject
 
             mainPart.Document = new WordDocument(new Body(sectionProps));
 
-            // Таблица
             var table = new Table();
 
-            
-            
 
-            // Границы таблицы
             var borders = new TableBorders(
                 new TopBorder { Val = BorderValues.Single, Size = 6 },
                 new BottomBorder { Val = BorderValues.Single, Size = 6 },
@@ -92,7 +86,6 @@ public partial class MainWindowViewModel : ObservableObject
             );
             table.AppendChild(new TableProperties(borders));
 
-            // Заголовки
             var header = new TableRow();
             header.Append(
                 HeaderCell("ФИО"),
@@ -114,14 +107,12 @@ public partial class MainWindowViewModel : ObservableObject
                 HeaderCell("СКЗИ")
             );
 
-            // Высота строки заголовков
             header.TableRowProperties = new TableRowProperties(
-                new TableRowHeight { Val = 900 } // примерно 1.2 см
+                new TableRowHeight { Val = 900 } 
             );
 
             table.Append(header);
 
-            // Данные сотрудников
             foreach (var emp in Employees)
             {
                 var row = new TableRow();
@@ -180,7 +171,7 @@ public partial class MainWindowViewModel : ObservableObject
         return new TableCell(
             new TableCellProperties(
                 new TableCellVerticalAlignment { Val = TableVerticalAlignmentValues.Center },
-                new TextDirection { Val = TextDirectionValues.BottomToTopLeftToRight }, // правильный поворот вправо
+                new TextDirection { Val = TextDirectionValues.BottomToTopLeftToRight }, 
                 new TableCellWidth { Type = TableWidthUnitValues.Auto }
             ),
             new Paragraph(
@@ -196,12 +187,6 @@ public partial class MainWindowViewModel : ObservableObject
     }
 
 
-
-
-
-
-
-    // Список сотрудников
     public ObservableCollection<Employee> Employees { get; } = new();
     public ObservableCollection<string> Departments { get; } = new();
     public ObservableCollection<string> Genders { get; } = new();
@@ -243,7 +228,6 @@ public partial class MainWindowViewModel : ObservableObject
         ? "Не авторизован"
         : $"{_currentEmployee.FullName} / {CurrentUser.Role}";
 
-    // Кнопки (доступность)
     [ObservableProperty] private bool canEdit;
     [ObservableProperty] private bool canDelete;
     [ObservableProperty] private bool canManageUsers;
@@ -266,7 +250,6 @@ public partial class MainWindowViewModel : ObservableObject
         LoadEmployees();
     }
 
-    // Настройка прав доступа
     private void ApplyRolePermissions()
     {
         switch (Role)
@@ -297,7 +280,6 @@ public partial class MainWindowViewModel : ObservableObject
         }
     }
 
-    // Загрузка сотрудников
     private async void LoadEmployees()
     {
         _allEmployees = await _employeeService.GetAllEmployeesAsync();
@@ -306,7 +288,6 @@ public partial class MainWindowViewModel : ObservableObject
         foreach (var e in _allEmployees)
             Employees.Add(e);
 
-        // === Квалификация ===
         Qualifications.Clear();
         Qualifications.Add("Все");
         foreach (var q in _allEmployees
@@ -315,7 +296,6 @@ public partial class MainWindowViewModel : ObservableObject
             .Distinct())
             Qualifications.Add(q);
 
-        // === Отдел ===
         Departments.Clear();
         Departments.Add("Все");
         foreach (var d in _allEmployees
@@ -324,13 +304,11 @@ public partial class MainWindowViewModel : ObservableObject
             .Distinct())
             Departments.Add(d);
 
-        // === Пол ===
         Genders.Clear();
         Genders.Add("Все");
         Genders.Add("M");
         Genders.Add("F");
 
-        // === ВАЖНО: выбираем первый элемент списка, а не строку "Все" ===
         SelectedQualification = "Все";
         SelectedDepartment = "Все";
         SelectedGender = "Все";
@@ -357,14 +335,12 @@ public partial class MainWindowViewModel : ObservableObject
 
     [ObservableProperty] private bool sortDescending;
 
-    // Обновить
     [RelayCommand]
     private void Refresh()
     {
         LoadEmployees();
     }
 
-    // Добавить сотрудника
     [RelayCommand]
     private void AddEmployee()
     {
@@ -377,7 +353,6 @@ public partial class MainWindowViewModel : ObservableObject
         LoadEmployees();
     }
 
-    // Изменить сотрудника
     [RelayCommand]
     private void EditEmployee()
     {
@@ -390,7 +365,6 @@ public partial class MainWindowViewModel : ObservableObject
         LoadEmployees();
     }
 
-    // Удалить сотрудника
     [RelayCommand]
     private async Task DeleteEmployee()
     {
@@ -400,7 +374,6 @@ public partial class MainWindowViewModel : ObservableObject
             return;
         }
 
-        // Показываем подтверждение
         bool confirm = await ShowConfirm($"Удалить сотрудника:\n{SelectedEmployee.FullName}?");
         if (!confirm)
             return;
@@ -473,10 +446,6 @@ public partial class MainWindowViewModel : ObservableObject
         return result;
     }
 
-
-
-
-    // Управление пользователями
     [RelayCommand]
     private void OpenUserForm()
     {
@@ -495,16 +464,15 @@ public partial class MainWindowViewModel : ObservableObject
     [RelayCommand]
     private void Logout()
     {
-        // Открываем окно входа
         var loginWindow = new LoginWindow();
         loginWindow.DataContext = new LoginViewModel(loginWindow);
-        // Получаем текущее главное окно
+        
         var lifetime = Application.Current.ApplicationLifetime as IClassicDesktopStyleApplicationLifetime;
         var mainWindow = lifetime?.MainWindow;
-        // Делаем окно входа главным
+        
         lifetime.MainWindow = loginWindow;
         loginWindow.Show();
-        // Закрываем старое окно
+        
         mainWindow?.Close();
     }
 
@@ -514,8 +482,6 @@ public partial class MainWindowViewModel : ObservableObject
     partial void OnSelectedSortOptionChanged(string value) => ApplyAllFilters();
     partial void OnSortDescendingChanged(bool value) => ApplyAllFilters();
 
-
-    // Допуски
     [RelayCommand]
     private void OpenAccessForm()
     {
@@ -527,7 +493,6 @@ public partial class MainWindowViewModel : ObservableObject
         win.ShowDialog(mainWindow);
     }
 
-    // Настройки
     [RelayCommand]
     private void OpenSettings()
     {
@@ -559,7 +524,6 @@ public partial class MainWindowViewModel : ObservableObject
     {
         IEnumerable<Employee> result = _allEmployees;
 
-        // Поиск
         if (!string.IsNullOrWhiteSpace(SearchText))
         {
             switch (SelectedSearchField)
@@ -584,7 +548,7 @@ public partial class MainWindowViewModel : ObservableObject
                     
                     break;
 
-                default: // Все поля
+                default: 
                     result = result.Where(e =>
                         (e.FullName?.IndexOf(SearchText, StringComparison.OrdinalIgnoreCase) ?? -1) >= 0 ||
 
@@ -619,7 +583,6 @@ public partial class MainWindowViewModel : ObservableObject
             }
         }
 
-        // Фильтрация
         if (SelectedDepartment != "Все")
             result = result.Where(e => e.DepartmentName == SelectedDepartment);
         if (SelectedGender != "Все")
@@ -627,7 +590,6 @@ public partial class MainWindowViewModel : ObservableObject
         if (SelectedQualification != "Все")
             result = result.Where(e => e.QualificationName == SelectedQualification);
         
-        // Сортировка
         if (SelectedSortOption != null)
         {
             result = SelectedSortOption switch
@@ -642,7 +604,7 @@ public partial class MainWindowViewModel : ObservableObject
             if (SortDescending)
                 result = result.Reverse();
         }
-        // Обновляем таблицу
+        
         Employees.Clear();
         foreach (var e in result)
             Employees.Add(e);
@@ -663,7 +625,7 @@ public partial class MainWindowViewModel : ObservableObject
             {
                 Text = message,
                 Margin = new Thickness(20),
-                TextWrapping = TextWrapping.Wrap // перенос строк
+                TextWrapping = TextWrapping.Wrap 
             }
         };
 

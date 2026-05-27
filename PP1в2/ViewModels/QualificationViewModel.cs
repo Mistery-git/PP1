@@ -53,7 +53,6 @@ public partial class QualificationViewModel : ObservableObject
             Qualifications.Add(q);
     }
 
-    // Добавление — открываем форму
     [RelayCommand]
     private async Task Add()
     {
@@ -66,7 +65,6 @@ public partial class QualificationViewModel : ObservableObject
         LoadQualifications();
     }
 
-    // Изменение — открываем форму
     [RelayCommand]
     private async Task Edit()
     {
@@ -81,7 +79,6 @@ public partial class QualificationViewModel : ObservableObject
         LoadQualifications();
     }
 
-    // Удаление
     [RelayCommand]
     private async Task Delete()
     {
@@ -108,7 +105,6 @@ public partial class QualificationViewModel : ObservableObject
         LoadQualifications();
     }
 
-    // Окно ошибки
     private void ShowError(string message)
     {
         var lifetime = App.Current.ApplicationLifetime as IClassicDesktopStyleApplicationLifetime;
@@ -125,14 +121,13 @@ public partial class QualificationViewModel : ObservableObject
             {
                 Text = message,
                 Margin = new Thickness(20),
-                TextWrapping = TextWrapping.Wrap // перенос строк
+                TextWrapping = TextWrapping.Wrap 
             }
         };
 
         dialog.ShowDialog(mainWindow);
     }
 
-    // Подтверждение
     private async Task<bool> ShowConfirm(string message)
     {
         var lifetime = Application.Current.ApplicationLifetime as IClassicDesktopStyleApplicationLifetime;

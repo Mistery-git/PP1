@@ -12,7 +12,6 @@ public class UserService
 
     private NpgsqlConnection GetConnection() => new(_connectionString);
 
-    // Получить user по employeeId
     public async Task<UserAccount?> GetUserByEmployeeIdAsync(int employeeId)
     {
         using var conn = GetConnection();
@@ -41,7 +40,6 @@ public class UserService
         };
     }
 
-    // Добавить нового user
     public async Task AddUserAsync(UserAccount user)
     {
         using var conn = GetConnection();
@@ -61,7 +59,6 @@ public class UserService
         await cmd.ExecuteNonQueryAsync();
     }
 
-    // Обновить user
     public async Task UpdateUserAsync(UserAccount user)
     {
         using var conn = GetConnection();
@@ -81,7 +78,6 @@ public class UserService
         await cmd.ExecuteNonQueryAsync();
     }
 
-    // Удалить user
     public async Task DeleteUserAsync(int employeeId)
     {
         using var conn = GetConnection();
@@ -95,7 +91,6 @@ public class UserService
         await cmd.ExecuteNonQueryAsync();
     }
 
-    // Проверить, существует ли user
     public async Task<bool> UserExistsAsync(int employeeId)
     {
         using var conn = GetConnection();

@@ -7,26 +7,22 @@
 
     <DockPanel Margin="10">
 
-        <!-- Блок кнопок закреплён сверху -->
         <Grid DockPanel.Dock="Top"
               ColumnDefinitions="*, *, *"
               Margin="0 0 0 10">
 
-            <!-- Левая кнопка -->
             <Button Content="Добавить"
                     Command="{Binding AddCommand}"
                     IsEnabled="{Binding CanAdd}"
                     Grid.Column="0"
                     HorizontalAlignment="Left"/>
 
-            <!-- Центральная кнопка -->
             <Button Content="Изменить"
                     Command="{Binding EditCommand}"
                     IsEnabled="{Binding CanEdit}"
                     Grid.Column="1"
                     HorizontalAlignment="Center"/>
 
-            <!-- Правая кнопка -->
             <Button Content="Удалить"
                     Command="{Binding DeleteCommand}"
                     IsEnabled="{Binding CanDelete}"
@@ -35,7 +31,6 @@
 
         </Grid>
 
-        <!-- Таблица занимает всё оставшееся пространство -->
         <ScrollViewer>
         <DataGrid ItemsSource="{Binding Cabinets}"
                   SelectedItem="{Binding SelectedCabinet}"

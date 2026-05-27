@@ -49,7 +49,6 @@ public class QualificationService
         using var conn = GetConnection();
         await conn.OpenAsync();
 
-        // 1. Проверка: используется ли квалификация сотрудниками
         var checkCmd = new NpgsqlCommand(
             "SELECT COUNT(*) FROM employee WHERE qualificationid = @id",
             conn);
@@ -61,7 +60,6 @@ public class QualificationService
         if (count > 0)
             throw new InvalidOperationException("Нельзя удалить квалификацию, которая используется сотрудниками.");
 
-        // 2. Удаление квалификации
         var cmd = new NpgsqlCommand(
             "DELETE FROM qualification WHERE qualificationid=@id",
             conn);

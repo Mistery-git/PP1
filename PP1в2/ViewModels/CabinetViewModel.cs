@@ -22,15 +22,12 @@ public partial class CabinetViewModel : ObservableObject
     public ObservableCollection<Cabinet> Cabinets { get; } = new();
     public ObservableCollection<Address> Addresses { get; } = new();
 
-    // Выбранный кабинет
     [ObservableProperty] private Cabinet? selectedCabinet;
 
-    // Поля формы (для CabinetFormWindow)
     [ObservableProperty] private string cabinetName = "";
     [ObservableProperty] private string cabinetNumber = "";
     [ObservableProperty] private Address? selectedAddress;
 
-    // Права доступа
     public bool CanAdd { get; }
     public bool CanEdit { get; }
     public bool CanDelete { get; }
@@ -54,7 +51,6 @@ public partial class CabinetViewModel : ObservableObject
         LoadCabinets();
     }
 
-    // Когда выбираем кабинет — заполняем поля формы
     partial void OnSelectedCabinetChanged(Cabinet? value)
     {
         if (value == null)
@@ -84,7 +80,6 @@ public partial class CabinetViewModel : ObservableObject
             Cabinets.Add(c);
     }
 
-    // Добавить
     [RelayCommand]
     private async Task Add()
     {
@@ -97,7 +92,6 @@ public partial class CabinetViewModel : ObservableObject
         LoadCabinets();
     }
 
-    // Изменить
     [RelayCommand]
     private async Task Edit()
     {
@@ -112,7 +106,6 @@ public partial class CabinetViewModel : ObservableObject
         LoadCabinets();
     }
 
-    // Удалить
     [RelayCommand]
     private async Task Delete()
     {
@@ -155,7 +148,7 @@ public partial class CabinetViewModel : ObservableObject
             {
                 Text = message,
                 Margin = new Thickness(20),
-                TextWrapping = TextWrapping.Wrap // перенос строк
+                TextWrapping = TextWrapping.Wrap 
             }
         };
 

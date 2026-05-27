@@ -17,13 +17,10 @@ public partial class AccessFormViewModel : ObservableObject
     private readonly EmployeeService _employeeService = new();
     private readonly AccessService _accessService = new();
 
-    // Список сотрудников
     public ObservableCollection<Employee> Employees { get; } = new();
 
-    // Выбранный сотрудник
     [ObservableProperty] private Employee? selectedEmployee;
 
-    // Допуски
     [ObservableProperty] private bool accessEcp;
     [ObservableProperty] private bool accessPdn;
     [ObservableProperty] private bool accessSki;
@@ -33,7 +30,6 @@ public partial class AccessFormViewModel : ObservableObject
         LoadEmployees();
     }
 
-    // Загрузка списка сотрудников
     private async void LoadEmployees()
     {
         Employees.Clear();
@@ -43,7 +39,6 @@ public partial class AccessFormViewModel : ObservableObject
             Employees.Add(e);
     }
 
-    // При выборе сотрудника — загрузить его допуски
     partial void OnSelectedEmployeeChanged(Employee? value)
     {
         if (value != null)
@@ -65,22 +60,18 @@ public partial class AccessFormViewModel : ObservableObject
         AccessSki = ski?.IsGranted ?? false;
     }
 
-    // Сохранение
     [RelayCommand]
     private async Task Save()
     {
         if (SelectedEmployee == null)
             return;
-        // === ВАЛИДАЦИЯ ДАННЫХ ===
-
-        // Сотрудник выбран
+        
         if (SelectedEmployee == null)
         {
             ShowError("Выберите сотрудника.");
             return;
         }
 
-        // Нельзя менять свои собственные допуски
         if (MainWindowViewModel.CurrentUser != null &&
             SelectedEmployee.EmployeeId == MainWindowViewModel.CurrentUser.EmployeeId)
         {
@@ -88,7 +79,6 @@ public partial class AccessFormViewModel : ObservableObject
             return;
         }
 
-        // Проверка существования сотрудника
         var exists = await _employeeService.GetEmployeeByIdAsync(SelectedEmployee.EmployeeId);
         if (exists == null)
         {
@@ -105,7 +95,6 @@ public partial class AccessFormViewModel : ObservableObject
         CloseWindow();
     }
 
-    // Закрытие окна
     [RelayCommand]
     private void Cancel()
     {
@@ -144,7 +133,7 @@ public partial class AccessFormViewModel : ObservableObject
             {
                 Text = message,
                 Margin = new Thickness(20),
-                TextWrapping = TextWrapping.Wrap // перенос строк
+                TextWrapping = TextWrapping.Wrap 
             }
         };
 

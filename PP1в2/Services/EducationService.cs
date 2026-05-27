@@ -41,7 +41,6 @@ public class EducationService
         using var conn = GetConnection();
         await conn.OpenAsync();
 
-        // 1. Проверка: используется ли образование сотрудниками
         var checkCmd = new NpgsqlCommand(
             "SELECT COUNT(*) FROM employee WHERE educationid = @id",
             conn);
@@ -53,7 +52,6 @@ public class EducationService
         if (count > 0)
             throw new InvalidOperationException("Нельзя удалить образование, которое используется сотрудниками.");
 
-        // 2. Удаление образования
         var cmd = new NpgsqlCommand(
             "DELETE FROM education WHERE educationid=@id",
             conn);

@@ -81,7 +81,7 @@ public class CabinetService
         using var conn = GetConnection();
         await conn.OpenAsync();
 
-        // Проверка: есть ли сотрудники в этом кабинете
+       
         var checkCmd = new NpgsqlCommand(
             "SELECT COUNT(*) FROM employee WHERE cabinetid = @id",
             conn);
@@ -93,7 +93,6 @@ public class CabinetService
         if (count > 0)
             throw new InvalidOperationException("Нельзя удалить кабинет, к которому привязаны сотрудники.");
 
-        // Если сотрудников нет — удаляем
         var cmd = new NpgsqlCommand(
             "DELETE FROM cabinet WHERE cabinetid=@id",
             conn);

@@ -19,7 +19,6 @@ namespace PP1b2
             if (param is null)
                 return null;
 
-            // Защита от строк
             if (param is string s)
                 return new TextBlock { Text = s };
 

@@ -46,9 +46,7 @@ public partial class QualificationFormViewModel : ObservableObject
     {
         if (LastQualifDate == null || NextQualifDate == null)
             return;
-        // === ВАЛИДАЦИЯ ДАННЫХ ===
-
-        // Название квалификации
+        
         if (string.IsNullOrWhiteSpace(QualificationName) || QualificationName.Length < 3)
         {
             ShowError("Название квалификации должно содержать минимум 3 символа.");
@@ -61,7 +59,6 @@ public partial class QualificationFormViewModel : ObservableObject
             return;
         }
 
-        // Дата последней квалификации
         if (LastQualifDate == null)
         {
             ShowError("Укажите дату последней квалификации.");
@@ -74,7 +71,6 @@ public partial class QualificationFormViewModel : ObservableObject
             return;
         }
 
-        // Дата следующей квалификации
         if (NextQualifDate == null)
         {
             ShowError("Укажите дату следующей квалификации.");
@@ -139,7 +135,7 @@ public partial class QualificationFormViewModel : ObservableObject
             {
                 Text = message,
                 Margin = new Thickness(20),
-                TextWrapping = TextWrapping.Wrap // перенос строк
+                TextWrapping = TextWrapping.Wrap 
             }
         };
 

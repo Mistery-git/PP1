@@ -10,9 +10,9 @@
         <!-- ВЕРХНЯЯ ПАНЕЛЬ -->
 <Grid DockPanel.Dock="Top" Margin="10">
     <Grid.ColumnDefinitions>
-        <ColumnDefinition Width="Auto"/>   <!-- Левая группа -->
-        <ColumnDefinition Width="*"/>      <!-- Пустое пространство -->
-        <ColumnDefinition Width="Auto"/>   <!-- Правая группа -->
+        <ColumnDefinition Width="Auto"/>   
+        <ColumnDefinition Width="*"/>      
+        <ColumnDefinition Width="Auto"/>   
     </Grid.ColumnDefinitions>
 
     <!-- ЛЕВАЯ ГРУППА -->

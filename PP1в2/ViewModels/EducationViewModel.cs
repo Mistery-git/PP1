@@ -128,7 +128,6 @@ public partial class EducationViewModel : ObservableObject
     }
 
 
-    // Простое окно ввода текста
     private async Task<string?> ShowInput(string message, string? defaultValue = "", int maxLength = 100)
     {
         var lifetime = Application.Current.ApplicationLifetime as IClassicDesktopStyleApplicationLifetime;
@@ -188,7 +187,7 @@ public partial class EducationViewModel : ObservableObject
             {
                 Text = message,
                 Margin = new Thickness(20),
-                TextWrapping = TextWrapping.Wrap // перенос строк
+                TextWrapping = TextWrapping.Wrap 
             }
         };
 

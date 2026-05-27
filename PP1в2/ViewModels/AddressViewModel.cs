@@ -103,8 +103,6 @@ public partial class AddressViewModel : ObservableObject
         LoadAddresses();
     }
 
-
-    // Простое окно ввода текста
     private async Task<string?> ShowInput(string message, string initialValue, int maxLength)
     {
         var lifetime = Application.Current.ApplicationLifetime as IClassicDesktopStyleApplicationLifetime;
@@ -158,7 +156,7 @@ public partial class AddressViewModel : ObservableObject
             {
                 Text = message,
                 Margin = new Thickness(20),
-                TextWrapping = TextWrapping.Wrap // перенос строк
+                TextWrapping = TextWrapping.Wrap 
             }
         };
 
